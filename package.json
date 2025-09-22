@@ -1,0 +1,35 @@
+{
+  "name": "shard-cli",
+  "version": "1.0.0",
+  "description": "Polyrepo microservices toolkit CLI",
+  "main": "dist/index.js",
+  "type": "module",
+  "bin": {
+    "shard": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/index.ts",
+    "start": "node dist/index.js",
+    "lint": "eslint .",
+    "test": "echo \"No tests yet\""
+  },
+  "keywords": [
+    "cli",
+    "microservices",
+    "docker",
+    "polyrepo"
+  ],
+  "author": "Илья Кривошапов",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^14.0.1",
+    "execa": "^9.6.0",
+    "inquirer": "^12.9.6"
+  },
+  "devDependencies": {
+    "@types/node": "^24.5.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  }
+}
